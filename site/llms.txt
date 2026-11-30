@@ -28,3 +28,15 @@
 - [NEWS（料理・お店の様子）](https://cafeandrestaurantpool-arch.github.io/pool-site/news/)
 - [貸切・ウェディング二次会](https://cafeandrestaurantpool-arch.github.io/pool-nara-wedding/)
 - English: https://cafeandrestaurantpool-arch.github.io/pool-site/en/ ／ Français: https://cafeandrestaurantpool-arch.github.io/pool-site/fr/ ／ 中文: https://cafeandrestaurantpool-arch.github.io/pool-site/zh/ ／ 한국어: https://cafeandrestaurantpool-arch.github.io/pool-site/ko/
+
+## 最近のNEWS（自動更新）
+- [奈良で楽しむ、色とりどりの旬野菜](https://pool-nara.netlify.app/news/2026-11-28/)
+- [奈良で味わう、野菜とお肉の前菜ディナー](https://pool-nara.netlify.app/news/2026-11-25/)
+- [奈良の吹き抜けと古い扉、船橋町の店内](https://pool-nara.netlify.app/news/2026-11-22/)
+- [奈良で味わう、季節の野菜の一皿](https://pool-nara.netlify.app/news/2026-11-19/)
+- [奈良で、自然派ワインと吹き抜けの店内を](https://pool-nara.netlify.app/news/2026-11-16/)
+- [船橋町で、ヴィンテージの店内をのんびり](https://pool-nara.netlify.app/news/2026-11-13/)
+- [奈良で、フレンチの忘年会と記念日を](https://pool-nara.netlify.app/news/2026-11-10/)
+- [奈良で、自然派ワインと囲む前菜の大皿](https://pool-nara.netlify.app/news/2026-11-09/)
+- [奈良で味わう、季節の肉料理とやさしい卵の一皿](https://pool-nara.netlify.app/news/2026-11-04/)
+- [奈良で味わう、前菜の盛り合わせとパテ](https://pool-nara.netlify.app/news/2026-11-01/)

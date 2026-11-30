@@ -247,6 +247,12 @@ def main():
     import optimize_images
     optimize_images.run(OUT)
     print("posts:", len(posts), "->", OUT)
+    # AI検索向け：llms.txt の最後に、最近のNEWS10本を自動で足す（src/base/llms.txt はそのまま）
+    lp = os.path.join(OUT, "llms.txt")
+    if os.path.exists(lp) and posts:
+        t = open(lp, encoding="utf-8").read().rstrip("\n")
+        t += "\n\n## 最近のNEWS（自動更新）\n" + "".join(f"- [{p['meta']['title']}]({URL}/news/{p['slug']}/)\n" for p in posts[:10])
+        open(lp, "w", encoding="utf-8").write(t)
     import analytics  # Google Analytics 4（全ページに1回だけ。予約・電話などのクリックも記録）
     print(f"GA4: {analytics.add_ga4(OUT)}ページ")
 
