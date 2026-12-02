@@ -30,7 +30,7 @@
 - English: https://cafeandrestaurantpool-arch.github.io/pool-site/en/ ／ Français: https://cafeandrestaurantpool-arch.github.io/pool-site/fr/ ／ 中文: https://cafeandrestaurantpool-arch.github.io/pool-site/zh/ ／ 한국어: https://cafeandrestaurantpool-arch.github.io/pool-site/ko/
 
 ## 最近のNEWS（自動更新）
-- [奈良で、旬の果実と自然派ワインを楽しむ](https://pool-nara.netlify.app/news/2026-12-01/)
+- [奈良で忘年会、クリスマスディナー、お節まで](https://pool-nara.netlify.app/news/2026-12-01/)
 - [奈良で楽しむ、色とりどりの旬野菜](https://pool-nara.netlify.app/news/2026-11-28/)
 - [奈良で味わう、野菜とお肉の前菜ディナー](https://pool-nara.netlify.app/news/2026-11-25/)
 - [奈良の吹き抜けと古い扉、船橋町の店内](https://pool-nara.netlify.app/news/2026-11-22/)
