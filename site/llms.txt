@@ -31,6 +31,7 @@
 - English: https://cafeandrestaurantpool-arch.github.io/pool-site/en/ ／ Français: https://cafeandrestaurantpool-arch.github.io/pool-site/fr/ ／ 中文: https://cafeandrestaurantpool-arch.github.io/pool-site/zh/ ／ 한국어: https://cafeandrestaurantpool-arch.github.io/pool-site/ko/
 
 ## 最近のNEWS（自動更新）
+- [奈良マラソンの週末に、忘年会のご予約承り中](https://pool-nara.netlify.app/news/2026-12-12/)
 - [奈良の船橋町、グラスの並ぶ席と花びらの前菜](https://pool-nara.netlify.app/news/2026-12-10/)
 - [船橋町で、テリーヌと一本のワインを](https://pool-nara.netlify.app/news/2026-12-07/)
 - [奈良・船橋町、ヴィンテージな店内でひと息](https://pool-nara.netlify.app/news/2026-12-04/)
@@ -40,4 +41,3 @@
 - [奈良の吹き抜けと古い扉、船橋町の店内](https://pool-nara.netlify.app/news/2026-11-22/)
 - [奈良で味わう、季節の野菜の一皿](https://pool-nara.netlify.app/news/2026-11-19/)
 - [奈良で、自然派ワインと吹き抜けの店内を](https://pool-nara.netlify.app/news/2026-11-16/)
-- [船橋町で、ヴィンテージの店内をのんびり](https://pool-nara.netlify.app/news/2026-11-13/)
